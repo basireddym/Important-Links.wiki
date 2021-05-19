@@ -32,6 +32,10 @@ https://medium.com/@rschoening/eks-client-authentication-f17f39228dc
 https://faun.pub/33-things-i-learned-while-being-a-cloud-solution-architect-def544b11b4c
 https://betterprogramming.pub/a-first-look-at-google-kubernetes-engine-autopilot-8c8faa947609
 
+# Docker:
+
+https://medium.com/@betz.mark/ten-tips-for-debugging-docker-containers-cde4da841a1d
+
 # Helm:
 https://jacum.medium.com/advanced-helm-practices-for-perfect-kubernetes-deployments-7fc4e00cc41c
 
