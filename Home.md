@@ -19,5 +19,17 @@ https://medium.com/clevyio/managing-secrets-in-ci-stages-with-aws-secrets-manage
 https://medium.com/risertech/production-eks-with-terraform-5ad9e76db425
 https://rdwaykos.medium.com/terraform-ansible-aws-5737542acdb6
 https://medium.com/@stojce/ci-cd-with-terraform-and-aws-codepipeline-3599a34e6450
+
+AWS:
 https://medium.com/empathyco/how-to-monitor-the-age-of-your-aws-credentials-using-terraform-go-aws-lambda-and-slack-a9cc0ad322a
 https://faun.pub/33-things-i-learned-while-being-a-cloud-solution-architect-def544b11b4c
+https://betterprogramming.pub/a-first-look-at-google-kubernetes-engine-autopilot-8c8faa947609
+
+Kubernetes:
+https://medium.com/avmconsulting-blog/provisioning-storage-in-kubernetes-e1dc5610318d
+
+Helm:
+https://jacum.medium.com/advanced-helm-practices-for-perfect-kubernetes-deployments-7fc4e00cc41c
+
+
+
