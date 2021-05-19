@@ -47,6 +47,13 @@ https://medium.com/the-programmer/kubernetes-fundamentals-for-absolute-beginners
 https://medium.com/@rschoening/read-only-access-to-kubernetes-cluster-fcf84670b698
 How to troubleshoot Kubernetes OOM and CPU Throttle: https://sysdig.com/blog/troubleshoot-kubernetes-oom/
 Kubernetes capacity planning: How to rightsize your cluster: https://sysdig.com/blog/kubernetes-capacity-planning/
+10 Kubernetes Best Practices You Can Easily Apply to Your Clusters: https://nirmata.com/2020/02/19/10-kubernetes-best-practices-you-can-easily-apply-to-your-clusters/
+What is Blue Green Deployment ? : 
+> https://www.opsmx.com/blog/blue-green-deployment/
+> https://semaphoreci.com/blog/continuous-blue-green-deployments-with-kubernetes
 
 Terraform:
 Terraform Provisioners: https://docs.google.com/document/d/156GDBzJo-SChuGxoeDTIpFFEbXVT8aPzDFaZdMPJ-qk/edit
+
+ITIL:
+https://www.atlassian.com/incident-management/kpis/sla-vs-slo-vs-sli
