@@ -20,11 +20,11 @@ https://medium.com/risertech/production-eks-with-terraform-5ad9e76db425
 https://rdwaykos.medium.com/terraform-ansible-aws-5737542acdb6
 https://medium.com/@stojce/ci-cd-with-terraform-and-aws-codepipeline-3599a34e6450
 
-Ansible
+# Ansible
 
 
 
-AWS:
+# AWS:
 https://medium.com/empathyco/how-to-monitor-the-age-of-your-aws-credentials-using-terraform-go-aws-lambda-and-slack-a9cc0ad322a
 https://medium.com/@rschoening/eks-client-authentication-f17f39228dc
 
@@ -32,28 +32,29 @@ https://medium.com/@rschoening/eks-client-authentication-f17f39228dc
 https://faun.pub/33-things-i-learned-while-being-a-cloud-solution-architect-def544b11b4c
 https://betterprogramming.pub/a-first-look-at-google-kubernetes-engine-autopilot-8c8faa947609
 
-Helm:
+# Helm:
 https://jacum.medium.com/advanced-helm-practices-for-perfect-kubernetes-deployments-7fc4e00cc41c
 
 
 
-Jenkins
+# Jenkins
 
 
-Kubernetes:
+# Kubernetes:
 https://medium.com/avmconsulting-blog/provisioning-storage-in-kubernetes-e1dc5610318d
 https://medium.com/avmconsulting-blog/horizontal-pod-autoscaler-hpa-in-kubernetes-part1-afba286becf
 https://medium.com/the-programmer/kubernetes-fundamentals-for-absolute-beginners-architecture-components-1f7cda8ea536
 https://medium.com/@rschoening/read-only-access-to-kubernetes-cluster-fcf84670b698
-How to troubleshoot Kubernetes OOM and CPU Throttle: https://sysdig.com/blog/troubleshoot-kubernetes-oom/
-Kubernetes capacity planning: How to rightsize your cluster: https://sysdig.com/blog/kubernetes-capacity-planning/
-10 Kubernetes Best Practices You Can Easily Apply to Your Clusters: https://nirmata.com/2020/02/19/10-kubernetes-best-practices-you-can-easily-apply-to-your-clusters/
-What is Blue Green Deployment ? : 
+**How to troubleshoot Kubernetes OOM and CPU Throttle:** https://sysdig.com/blog/troubleshoot-kubernetes-oom/
+**Kubernetes capacity planning & How to rightsize your cluster:** https://sysdig.com/blog/kubernetes-capacity-planning/
+**10 Kubernetes Best Practices You Can Easily Apply to Your Clusters:** https://nirmata.com/2020/02/19/10-kubernetes-best-practices-you-can-easily-apply-to-your-clusters/
+
+**What is Blue Green Deployment ?**
 > https://www.opsmx.com/blog/blue-green-deployment/
 > https://semaphoreci.com/blog/continuous-blue-green-deployments-with-kubernetes
 
-Terraform:
+# Terraform:
 Terraform Provisioners: https://docs.google.com/document/d/156GDBzJo-SChuGxoeDTIpFFEbXVT8aPzDFaZdMPJ-qk/edit
 
-ITIL:
+# ITIL:
 https://www.atlassian.com/incident-management/kpis/sla-vs-slo-vs-sli
