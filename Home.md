@@ -1,0 +1,23 @@
+Welcome to the Important-Links wiki!
+
+
+https://medium.com/polymatic-systems/service-mesh-wars-goodbye-istio-b047d9e533c7
+https://medium.com/swlh/kubernetes-observability-log-aggregation-using-elk-stack-d998759d4f6
+https://medium.com/pradpoddar/3-reverse-proxy-architectures-for-kubernetes-b67acd60f96
+https://jacum.medium.com/advanced-helm-practices-for-perfect-kubernetes-deployments-7fc4e00cc41c
+https://sandeepbaldawa.medium.com/service-accounts-in-k8s-kubernetes-2779ee4fb331
+https://medium.com/swlh/design-principles-and-practices-for-terraform-276b2c463563
+https://medium.com/lensesio/gitops-and-k8s-bootstrapping-752a1d8d7085
+https://medium.com/nerd-for-tech/autoscaling-in-kubernetes-hpa-vpa-ab61a2177950
+https://tonylixu.medium.com/terraform-upgrade-to-v0-15-3-best-practices-7b28a7e50b7d
+https://medium.com/@nicolasgrasset/terraform-modules-to-stay-dry-677b899a4152
+https://medium.com/@robinflume/about-infrastructure-on-aws-automated-with-terraform-ansible-and-gitlab-ci-5888fe2e85fc
+https://quileswest.medium.com/creating-kubernetes-cluster-on-amazon-eks-a63c30a755c8
+https://itnext.io/architecture-for-a-startup-86651962bc99
+https://medium.com/@mda590/an-update-to-hybrid-dns-for-the-enterprise-on-aws-introducing-route-53-resolver-for-hybrid-cloud-74e55d4e67a2
+https://medium.com/clevyio/managing-secrets-in-ci-stages-with-aws-secrets-manager-7240938ddf41
+https://medium.com/risertech/production-eks-with-terraform-5ad9e76db425
+https://rdwaykos.medium.com/terraform-ansible-aws-5737542acdb6
+https://medium.com/@stojce/ci-cd-with-terraform-and-aws-codepipeline-3599a34e6450
+https://medium.com/empathyco/how-to-monitor-the-age-of-your-aws-credentials-using-terraform-go-aws-lambda-and-slack-a9cc0ad322a
+https://faun.pub/33-things-i-learned-while-being-a-cloud-solution-architect-def544b11b4c
