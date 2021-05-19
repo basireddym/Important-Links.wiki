@@ -51,6 +51,7 @@ https://medium.com/@rschoening/read-only-access-to-kubernetes-cluster-fcf84670b6
 
 **What is Blue Green Deployment ?**
 > https://www.opsmx.com/blog/blue-green-deployment/
+
 > https://semaphoreci.com/blog/continuous-blue-green-deployments-with-kubernetes
 
 # Terraform:
