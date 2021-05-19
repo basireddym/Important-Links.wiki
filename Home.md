@@ -45,6 +45,8 @@ https://medium.com/avmconsulting-blog/provisioning-storage-in-kubernetes-e1dc561
 https://medium.com/avmconsulting-blog/horizontal-pod-autoscaler-hpa-in-kubernetes-part1-afba286becf
 https://medium.com/the-programmer/kubernetes-fundamentals-for-absolute-beginners-architecture-components-1f7cda8ea536
 https://medium.com/@rschoening/read-only-access-to-kubernetes-cluster-fcf84670b698
+How to troubleshoot Kubernetes OOM and CPU Throttle: https://sysdig.com/blog/troubleshoot-kubernetes-oom/
+Kubernetes capacity planning: How to rightsize your cluster: https://sysdig.com/blog/kubernetes-capacity-planning/
 
 Terraform:
 Terraform Provisioners: https://docs.google.com/document/d/156GDBzJo-SChuGxoeDTIpFFEbXVT8aPzDFaZdMPJ-qk/edit
