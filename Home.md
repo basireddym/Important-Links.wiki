@@ -71,6 +71,9 @@ https://medium.com/@rschoening/read-only-access-to-kubernetes-cluster-fcf84670b6
 
 > https://semaphoreci.com/blog/continuous-blue-green-deployments-with-kubernetes
 
+https://www.stackrox.com/post/2020/05/kubernetes-security-101/
+https://www.openshift.com/blog/5-kubernetes-rbac-mistakes-you-must-avoid
+
 # Terraform:
 Terraform Provisioners: https://docs.google.com/document/d/156GDBzJo-SChuGxoeDTIpFFEbXVT8aPzDFaZdMPJ-qk/edit
 https://medium.com/@nicolasgrasset/terraform-modules-to-stay-dry-677b899a4152
