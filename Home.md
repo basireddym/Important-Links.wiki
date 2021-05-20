@@ -40,6 +40,10 @@ https://betterprogramming.pub/a-first-look-at-google-kubernetes-engine-autopilot
 https://medium.com/@betz.mark/ten-tips-for-debugging-docker-containers-cde4da841a1d
 https://semaphoreci.com/blog/benchmark-docker-builds-semaphore
 https://kb.novaordis.com/index.php/Docker_Networking_Concepts
+https://docs.docker.com/docker-for-mac/troubleshoot/
+https://www.edureka.co/community/55640/jenkins-docker-docker-image-jenkins-pipeline-docker-registry
+https://www.brightbox.com/blog/2018/01/22/push-builds-to-dockerhub/
+
 
 # Helm:
 https://jacum.medium.com/advanced-helm-practices-for-perfect-kubernetes-deployments-7fc4e00cc41c
@@ -47,7 +51,11 @@ https://jacum.medium.com/advanced-helm-practices-for-perfect-kubernetes-deployme
 
 
 # Jenkins
-
+https://medium.com/edureka/jenkins-cheat-sheet-e0f7e25558a3
+https://medium.com/swlh/jenkins-pipeline-to-create-docker-image-and-push-to-docker-hub-721919512f2
+https://www.edureka.co/community/55640/jenkins-docker-docker-image-jenkins-pipeline-docker-registry
+https://faun.pub/docker-build-push-with-declarative-pipeline-in-jenkins-2f12c2e43807
+https://medium.com/edureka/jenkins-interview-questions-7bb54bc8c679
 
 # Kubernetes:
 https://medium.com/avmconsulting-blog/provisioning-storage-in-kubernetes-e1dc5610318d
