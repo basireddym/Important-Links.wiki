@@ -67,6 +67,7 @@ https://medium.com/@rschoening/read-only-access-to-kubernetes-cluster-fcf84670b6
 Terraform Provisioners: https://docs.google.com/document/d/156GDBzJo-SChuGxoeDTIpFFEbXVT8aPzDFaZdMPJ-qk/edit
 https://medium.com/@nicolasgrasset/terraform-modules-to-stay-dry-677b899a4152
 https://tonylixu.medium.com/terraform-upgrade-to-v0-15-3-best-practices-7b28a7e50b7d
+https://medium.com/mineiros/the-ultimate-guide-on-how-to-write-terraform-modules-part-1-81f86d31f024
 
 # ITIL:
 https://www.atlassian.com/incident-management/kpis/sla-vs-slo-vs-sli
