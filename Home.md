@@ -39,6 +39,7 @@ https://betterprogramming.pub/a-first-look-at-google-kubernetes-engine-autopilot
 
 https://medium.com/@betz.mark/ten-tips-for-debugging-docker-containers-cde4da841a1d
 https://semaphoreci.com/blog/benchmark-docker-builds-semaphore
+https://kb.novaordis.com/index.php/Docker_Networking_Concepts
 
 # Helm:
 https://jacum.medium.com/advanced-helm-practices-for-perfect-kubernetes-deployments-7fc4e00cc41c
