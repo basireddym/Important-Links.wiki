@@ -27,6 +27,9 @@ https://medium.com/@stojce/ci-cd-with-terraform-and-aws-codepipeline-3599a34e645
 # AWS:
 https://medium.com/empathyco/how-to-monitor-the-age-of-your-aws-credentials-using-terraform-go-aws-lambda-and-slack-a9cc0ad322a
 https://medium.com/@rschoening/eks-client-authentication-f17f39228dc
+https://medium.com/clevyio/managing-secrets-in-ci-stages-with-aws-secrets-manager-7240938ddf41
+https://rdwaykos.medium.com/terraform-ansible-aws-5737542acdb6
+
 
 
 https://faun.pub/33-things-i-learned-while-being-a-cloud-solution-architect-def544b11b4c
@@ -35,6 +38,7 @@ https://betterprogramming.pub/a-first-look-at-google-kubernetes-engine-autopilot
 # Docker:
 
 https://medium.com/@betz.mark/ten-tips-for-debugging-docker-containers-cde4da841a1d
+https://semaphoreci.com/blog/benchmark-docker-builds-semaphore
 
 # Helm:
 https://jacum.medium.com/advanced-helm-practices-for-perfect-kubernetes-deployments-7fc4e00cc41c
@@ -60,6 +64,8 @@ https://medium.com/@rschoening/read-only-access-to-kubernetes-cluster-fcf84670b6
 
 # Terraform:
 Terraform Provisioners: https://docs.google.com/document/d/156GDBzJo-SChuGxoeDTIpFFEbXVT8aPzDFaZdMPJ-qk/edit
+https://medium.com/@nicolasgrasset/terraform-modules-to-stay-dry-677b899a4152
+https://tonylixu.medium.com/terraform-upgrade-to-v0-15-3-best-practices-7b28a7e50b7d
 
 # ITIL:
 https://www.atlassian.com/incident-management/kpis/sla-vs-slo-vs-sli
